@@ -249,6 +249,7 @@ GEM
     rdoc (6.14.0)
       erb
       psych (>= 4.0.0)
+    redis (4.8.1)
     regexp_parser (2.10.0)
     reline (0.6.1)
       io-console (~> 0.5)
@@ -374,6 +375,7 @@ DEPENDENCIES
   propshaft
   puma (>= 5.0)
   rails (~> 8.0.2)
+  redis (~> 4.0)
   rubocop-rails-omakase
   selenium-webdriver
   simple_form (~> 5.1.0)
