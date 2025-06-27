@@ -68,3 +68,6 @@ end
 
 # Use Redis for Action Cable
 gem "redis", "~> 4.0"
+
+# Use Devise for Authentication
+gem "devise", "~> 4.9.3"
