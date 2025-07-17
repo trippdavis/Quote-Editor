@@ -67,7 +67,7 @@ group :test do
 end
 
 # Use Redis for Action Cable
-gem "redis", "~> 4.0"
+gem "redis", "~> 5.4"
 
 # Use Devise for Authentication
 gem "devise", "~> 4.9.3"
